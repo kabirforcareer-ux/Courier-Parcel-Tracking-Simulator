@@ -1,0 +1,7 @@
+tracking_id,sender,receiver,destination,weight_kg,distance_km,mode,cost_inr,status
+TRK1001,Faojul Kabir,Arindam Talukder,Kolkata,2.5,200.0,Express,345.0,Delivered
+TRK1002,Ramij Islam,Deep Giri,Durgapur,1.2,150.0,Standard,135.0,In Transit
+TRK1003,Afnan Karim,Rahul Tunga,Siliguri,5.0,380.0,Express,630.0,Out for Delivery
+TRK1004,Parvin Khatun,Anushka Ray,Asansol,0.8,180.0,Standard,130.0,Booked
+TRK1005,Soumodip Biswas,Sanchayan Bera,Howrah,3.4,210.0,Standard,275.0,Delivered
+TRK1006,Faojul Kabir Pasha,Ramij Islam,Kolkata,3.0,12.0,Express,266.0,Booked
